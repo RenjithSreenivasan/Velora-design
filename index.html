@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velora</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <!-- brand -->
+        <a class="brand" href="">
+
+            <div class="logo-box">
+                <span class="brandname">Velora</span>
+            </div>
+        </a>
+        <!-- cleckbox -->
+        <input type="checkbox" id="check">
+        <!-- label include 2 items -->
+        <!-- menu -->
+        <label for="check" class="icons">
+            <i id="menuicon" class="fa-solid fa-bars" style="color: #F4EBDD;"></i>
+            <!-- close menu -->
+            <i id="closeicon" class="fa-solid fa-xmark" style="color: #F4EBDD;"></i>
+        </label>
+        <!-- links -->
+        <ul class="navlinks">
+            <li class="links"><a href="#home" class="link">Home</a></li>
+            <li class="links"><a href="#destination" class="link">Destination</a></li>
+            <li class="links"><a href="#packages" class="link">Packages</a></li>
+            <li class="links"><a href="#reviews" class="link">Reviews</a></li>
+            <li class="links"><a href="#contact" class="link">Contact</a></li>
+
+        </ul>
+    </nav>
+    <section id="home" class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="./Image/70463-538463758_medium.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1>Explore The World</h1>
+            <p>Create unforgettable memories with Velora Travels</p>
+            <button>Book Now</button>
+        </div>
+    </section>
+    <section class="mobile-sections">
+    
+    <a href="#destination" class="mobile-card">
+        
+        <div class="mobile-left">
+            <i id="des" class="fa-solid fa-location-dot"></i>
+            <span>Popular Destinations</span>
+        </div>
+        <i class="fa-solid fa-chevron-right"></i>
+    </a>
+
+    <a href="#packages" class="mobile-card">
+        <div class="mobile-left">
+            <i class="fa-solid fa-suitcase"></i>
+            <span>Tour Packages</span>
+        </div>
+        <i class="fa-solid fa-chevron-right"></i>
+    </a>
+
+    <a href="#reviews" class="mobile-card">
+        <div class="mobile-left">
+            <i class="fa-solid fa-user"></i>
+            <span>Customer Reviews</span>
+        </div>
+        <i class="fa-solid fa-chevron-right"></i>
+    </a>
+
+    <a href="#contact" class="mobile-card">
+        <div class="mobile-left">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact Us</span>
+        </div>
+        <i class="fa-solid fa-chevron-right"></i>
+    </a>
+
+</section>
+    <section  id="destination" class="destination">
+
+        <div class="place">
+            <img class="placeimg" src="./Image/paris.png" alt="">
+            <h3 class="placename">France</h3>
+        </div>
+
+        <div class="place">
+            <img class="placeimg" src="./Image/japan.jpg" alt="">
+            <h3 class="placename">Japan</h3>
+        </div>
+
+        <div class="place">
+            <img class="placeimg" src="./Image/agra.jpg" alt="">
+            <h3 class="placename">India</h3>
+        </div>
+
+        <div class="place">
+            <img class="placeimg" src="./Image/Rome.jpg" alt="">
+            <h3 class="placename">Rome</h3>
+        </div>
+
+    </section>
+    <section class="packages" id="packages">
+
+        <h2 class="section-title">Tour Packages</h2>
+
+        <div class="package-container">
+
+            <div class="package-card">
+                <img src="./Image/1.jpg" alt="">
+                <div class="package-content">
+                    <h3>Paris Escape</h3>
+                    <p>5 Days • 4 Nights • Eiffel Tower & City Tour</p>
+
+                    <div class="package-footer">
+                        <span class="price">$499</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="./Image/2.jpg" alt="">
+                <div class="package-content">
+                    <h3>Japan Adventure</h3>
+                    <p>7 Days • Tokyo • Kyoto • Mount Fuji</p>
+
+                    <div class="package-footer">
+                        <span class="price">$799</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="./Image/3.jpg" alt="">
+                <div class="package-content">
+                    <h3>Dubai Luxury</h3>
+                    <p>4 Days • Burj Khalifa • Desert Safari</p>
+
+                    <div class="package-footer">
+                        <span class="price">$599</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="reviews" id="reviews">
+
+        <h2 class="section-title">What Our Travelers Say</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+                <img src="./Image/renjith.png" alt="">
+                <h3>Renjith Sreenivasan</h3>
+                <div class="stars">★★★★★</div>
+                <p>
+                    Amazing experience! Velora Travels planned our trip perfectly.
+                    Everything was smooth and memorable.
+                </p>
+            </div>
+
+            <div class="review-card">
+                <img src="./Image/MESSI.jpg" alt="">
+                <h3>L.Messi</h3>
+                <div class="stars">★★★★★</div>
+                <p>
+                    Excellent service and great destinations. The support team was
+                    helpful throughout the journey.
+                </p>
+            </div>
+
+            <div class="review-card">
+                <img src="./Image/njr.jpg" alt="">
+                <h3>Neymar Jr</h3>
+                <div class="stars">★★★★★</div>
+                <p>
+                    One of the best travel agencies I've used. Highly recommended
+                    for luxury vacations.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-form">
+
+                <input type="text" placeholder="Your Name">
+
+                <input type="email" placeholder="Your Email">
+
+                <textarea rows="6" placeholder="Your Message"></textarea>
+
+                <button>Send Message</button>
+
+            </div>
+
+            <div class="contact-image">
+                <img src="./Image/condact.jpg" alt="Travel">
+            </div>
+
+        </div>
+
+    </section>
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- About -->
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <p>
+                    Velora Travels helps you discover amazing destinations,
+                    unforgettable experiences, and luxury travel packages
+                    around the world.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#destination">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <!-- Destinations -->
+            <div class="footer-box">
+                <h3>Top Destinations</h3>
+
+                <a href="#">Paris</a>
+                <a href="#">Bali</a>
+                <a href="#">Maldives</a>
+                <a href="#">Dubai</a>
+                <a href="#">Switzerland</a>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-box">
+                <h3>Newsletter</h3>
+
+                <input type="email" placeholder="Enter your email">
+
+                <button>Subscribe</button>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Velora Travels. All Rights Reserved.
+        </div>
+
+    </footer>
+    
+</body>
+
+</html>
